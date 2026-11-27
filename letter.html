@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter for Sulagna ❤</title>
+<meta name="description" content="For Sulagna — my best friend, my life partner, my forever.">
+<meta property="og:title" content="For Sulagna ❤">
+<meta property="og:description" content="My best friend, my life partner, my forever.">
+<meta property="og:image" content="photos/p13.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section>
+  <p class="eyebrow reveal">sealed with love</p>
+  <h2 class="title reveal">A letter for you</h2>
+  <p class="lead reveal">Tap the envelope, my love.</p>
+  <div class="envelope-wrap">
+    <div class="envelope" id="env"><div class="seal">❤</div></div>
+    <article class="paper" id="paper">
+      <div class="stamp"><img src="photos/p10.jpg" alt=""></div>
+      <p class="to">My dearest Sulagna,</p>
+      <p>I don't know where to begin, because every beginning I can think of leads back to you. You are my best friend, the first person I want to tell everything to: the good, the silly and the hard.</p>
+      <p>You are my life partner. Not just someone I love, but someone I want to build a whole life with: every morning, every argument, every quiet evening, every dream.</p>
+      <p>I know we fight a lot. I know sometimes I say the wrong thing, and sometimes we are both too stubborn to say sorry first. But even in the middle of the biggest fight, there is one thing I am always sure of.</p>
+      <p class="big">I never imagine my life without you.</p>
+      <p>Every fight ends with us, still together. And that is what love is to me: not never fighting, but always choosing each other again.</p>
+      <p>Thank you for your patience, your smile, your care, and for being the most beautiful person, inside and out, that I have ever known.</p>
+      <p class="big">I love you, Sulagna. Today, tomorrow, always.</p>
+      <p class="sign">Forever yours ❤</p>
+    </article>
+  </div>
+  <div class="next-page"><a class="btn ghost" href="gallery.html">See how beautiful you are →</a></div>
+</section>
+</main>
+<footer><span class="script">Forever yours</span>made with every heartbeat, only for Sulagna ❤</footer>
+<script src="script.js"></script>
+<script>
+const env=document.getElementById('env'),paper=document.getElementById('paper');
+env.addEventListener('click',e=>{if(env.classList.contains('open'))return;env.classList.add('open');
+const r=env.getBoundingClientRect();window.__burst(r.left+r.width/2,r.top+r.height/2,45);
+setTimeout(()=>{paper.classList.add('show');paper.scrollIntoView({behavior:'smooth',block:'start'})},900);});
+</script>
+</body>
+</html>

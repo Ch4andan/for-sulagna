@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever ❤</title>
+<meta name="description" content="For Sulagna — my best friend, my life partner, my forever.">
+<meta property="og:title" content="For Sulagna ❤">
+<meta property="og:description" content="My best friend, my life partner, my forever.">
+<meta property="og:image" content="photos/p13.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section class="forever">
+  <p class="eyebrow reveal">the last page, the first promise</p>
+  <div class="duo reveal">
+    <div class="arch"><img src="photos/p4.jpg" alt="Sulagna"></div>
+    <div class="arch"><img src="photos/p12.jpg" alt="Sulagna"></div>
+  </div>
+  <p class="lead reveal">I can't promise we'll never fight. But I promise I'll always hold your hand after we do.</p>
+  <p class="question reveal">Sulagna, will you stay with me forever?</p>
+  <div class="choices" id="choices">
+    <button class="btn" id="yesBtn">Yes, forever ❤</button>
+    <button class="btn ghost" id="noBtn">No</button>
+  </div>
+  <div class="yes-msg" id="yesMsg">
+    <h3>I knew it!</h3>
+    <p>You and me, always. I love you, Sulagna. 💍</p>
+  </div>
+</section>
+</main>
+<footer><span class="script">Forever yours</span>made with every heartbeat, only for Sulagna ❤</footer>
+<script src="script.js"></script>
+<script>
+const no=document.getElementById('noBtn'),yes=document.getElementById('yesBtn');let s=1;
+const dodge=()=>{no.style.transform=`translate(${(Math.random()-.5)*260}px,${(Math.random()-.5)*120}px)`;
+s+=.15;yes.style.transform=`scale(${s})`;
+const t=['No','Are you sure?','Think again 🥺','Wrong button!','Try the other one ❤','Nope, not allowed'];
+no.textContent=t[Math.min(t.length-1,Math.round((s-1)/.15))];};
+no.addEventListener('mouseenter',dodge);no.addEventListener('click',e=>{e.preventDefault();dodge()});
+yes.addEventListener('click',()=>{document.getElementById('choices').style.display='none';
+document.getElementById('yesMsg').classList.add('show');
+let k=0;const iv=setInterval(()=>{window.__burst(Math.random()*innerWidth,innerHeight*.6,40);if(++k>8)clearInterval(iv)},250);});
+</script>
+</body>
+</html>

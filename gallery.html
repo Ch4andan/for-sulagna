@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Her Beauty ❤</title>
+<meta name="description" content="For Sulagna — my best friend, my life partner, my forever.">
+<meta property="og:title" content="For Sulagna ❤">
+<meta property="og:description" content="My best friend, my life partner, my forever.">
+<meta property="og:image" content="photos/p13.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section>
+  <p class="eyebrow reveal">the prettiest girl in every room</p>
+  <h2 class="title reveal">Her Beauty</h2>
+  <p class="lead reveal">Every picture of you is my favourite picture.</p>
+  <div class="masonry" id="gal">
+    <figure class="polaroid reveal"><img src="photos/p13.jpg" alt="Sulagna" loading="lazy"><figcaption>My whole world</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p4.jpg" alt="Sulagna" loading="lazy"><figcaption>That smile is home</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p9.jpg" alt="Sulagna" loading="lazy"><figcaption>Lost in thought, lost in you</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p6.jpg" alt="Sulagna" loading="lazy"><figcaption>My favourite view</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p10.jpg" alt="Sulagna" loading="lazy"><figcaption>Prettiest in green</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p8.jpg" alt="Sulagna" loading="lazy"><figcaption>Dreaming big, always</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p5.jpg" alt="Sulagna" loading="lazy"><figcaption>Sunshine in a saree</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p12.jpg" alt="Sulagna" loading="lazy"><figcaption>Elegance has a name</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p7.jpg" alt="Sulagna" loading="lazy"><figcaption>Grace, effortlessly</figcaption></figure>
+    <figure class="polaroid reveal"><img src="photos/p11.jpg" alt="Sulagna" loading="lazy"><figcaption>My peace</figcaption></figure>
+  </div>
+  <div class="next-page"><a class="btn ghost" href="us.html">Now, about us →</a></div>
+</section>
+<div class="lightbox" id="lb">
+  <button class="lb-btn lb-close" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" aria-label="Previous">‹</button>
+  <img alt=""><p></p>
+  <button class="lb-btn lb-next" aria-label="Next">›</button>
+</div>
+</main>
+<footer><span class="script">Forever yours</span>made with every heartbeat, only for Sulagna ❤</footer>
+<script src="script.js"></script>
+<script>
+const figs=[...document.querySelectorAll('.polaroid')],lb=document.getElementById('lb'),
+lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');let cur=0;
+function show(i){cur=(i+figs.length)%figs.length;lbImg.src=figs[cur].querySelector('img').src;
+lbCap.textContent=figs[cur].querySelector('figcaption').textContent;lb.classList.add('show');}
+figs.forEach((f,i)=>f.addEventListener('click',()=>show(i)));
+lb.querySelector('.lb-close').onclick=()=>lb.classList.remove('show');
+lb.querySelector('.lb-prev').onclick=e=>{e.stopPropagation();show(cur-1)};
+lb.querySelector('.lb-next').onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('show')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('show'))return;
+if(e.key==='Escape')lb.classList.remove('show');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+</script>
+</body>
+</html>

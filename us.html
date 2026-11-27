@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Us ❤</title>
+<meta name="description" content="For Sulagna — my best friend, my life partner, my forever.">
+<meta property="og:title" content="For Sulagna ❤">
+<meta property="og:description" content="My best friend, my life partner, my forever.">
+<meta property="og:image" content="photos/p13.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section>
+  <p class="eyebrow reveal">you &amp; me</p>
+  <h2 class="title reveal">Us</h2>
+  <div class="selfie reveal"><img src="photos/p16.jpg" alt="Sulagna and me"></div>
+  <p class="selfie-cap reveal">My favourite place is next to you</p>
+  <div class="timeline">
+    <div class="t-item reveal"><h3>Best friends first</h3><p>Before anything else, you were my friend, the one who understood me without me having to explain.</p></div>
+    <div class="t-item reveal"><h3>Then, my everything</h3><p>Somewhere along the way, you became the person my whole day revolves around.</p></div>
+    <div class="t-item reveal"><h3>Yes, we fight</h3><p>A lot. Loudly sometimes. Over small things and silly things. And I'd still never trade it for a calm life without you.</p></div>
+    <div class="t-item reveal"><h3>And we always come back</h3><p>Because no fight is ever bigger than us. Every "sorry" brings us closer.</p></div>
+    <div class="t-item reveal"><h3>Life partners</h3><p>Today, tomorrow, and every page still unwritten. I want all of it with you.</p></div>
+  </div>
+</section>
+<section>
+  <p class="eyebrow reveal">tap each card</p>
+  <h2 class="title reveal">Reasons I love you</h2>
+  <div class="reasons">
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>One</span><small>tap me</small></div></div><div class="reason-face reason-back">Your smile fixes my worst days.</div></div></div>
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>Two</span><small>tap me</small></div></div><div class="reason-face reason-back">You care for me even when you're angry at me.</div></div></div>
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>Three</span><small>tap me</small></div></div><div class="reason-face reason-back">You're my best friend and my love, both at once.</div></div></div>
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>Four</span><small>tap me</small></div></div><div class="reason-face reason-back">You look like a dream in a saree. (And in everything.)</div></div></div>
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>Five</span><small>tap me</small></div></div><div class="reason-face reason-back">After every fight, you're still the one I run to.</div></div></div>
+<div class="reason reveal"><div class="reason-inner"><div class="reason-face reason-front"><div><span>Six</span><small>tap me</small></div></div><div class="reason-face reason-back">Simply because you are you, Sulagna.</div></div></div>
+  </div>
+  <div class="next-page"><a class="btn" href="forever.html">One last thing… ❤</a></div>
+</section>
+</main>
+<footer><span class="script">Forever yours</span>made with every heartbeat, only for Sulagna ❤</footer>
+<script src="script.js"></script>
+<script>
+document.querySelectorAll('.reason').forEach(r=>r.addEventListener('click',e=>{r.classList.toggle('flip');
+if(r.classList.contains('flip'))window.__burst(e.clientX,e.clientY,14);}));
+</script>
+</body>
+</html>
